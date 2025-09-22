@@ -22,6 +22,7 @@ export default function Header() {
 
           {/* Desktop Navigation */}
           <nav className="hidden md:flex items-center space-x-8">
+            <Link href="/courses" className="hover:text-cyan-400 transition-colors">Courses</Link>
             <Link href="/home" className="hover:text-cyan-400 transition-colors">Practice</Link>
             <Link href="/session" className="hover:text-cyan-400 transition-colors">Session</Link>
             <Link href="/dashboard" className="hover:text-cyan-400 transition-colors">Dashboard</Link>
@@ -62,6 +63,7 @@ export default function Header() {
         {isMenuOpen && (
           <div className="md:hidden">
             <div className="px-2 pt-2 pb-3 space-y-1 bg-gray-800 rounded-lg mt-2">
+              <Link href="/courses" className="block px-3 py-2 text-base font-medium hover:text-cyan-400 hover:bg-gray-700 rounded-md">Courses</Link>
               <Link href="/home" className="block px-3 py-2 text-base font-medium hover:text-cyan-400 hover:bg-gray-700 rounded-md">Practice</Link>
               <Link href="/session" className="block px-3 py-2 text-base font-medium hover:text-cyan-400 hover:bg-gray-700 rounded-md">Session</Link>
               <Link href="/dashboard" className="block px-3 py-2 text-base font-medium hover:text-cyan-400 hover:bg-gray-700 rounded-md">Dashboard</Link>

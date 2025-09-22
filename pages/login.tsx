@@ -34,7 +34,7 @@ export default function LoginPage() {
           email: 'demo@ai-charya.com',
           role: 'student'
         }));
-        router.push('/dashboard');
+        router.push('/courses');
       }, 1000);
     } else {
       setTimeout(() => {

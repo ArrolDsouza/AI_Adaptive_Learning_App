@@ -18,7 +18,7 @@ export default function MicroStepCard({ activity, onComplete }: Props) {
 
   if (activity.type === 'mcq') {
     return (
-      <div className="p-6 bg-white rounded-2xl shadow max-w-md w-full">
+      <div className="p-6 bg-black rounded-2xl shadow max-w-md w-full">
         <div className="text-lg font-semibold mb-4">{activity.prompt}</div>
         <div className="grid gap-3">
           {activity.choices?.map((c) => (
@@ -35,7 +35,7 @@ export default function MicroStepCard({ activity, onComplete }: Props) {
 
   if (activity.type === 'input') {
     return (
-      <div className="p-6 bg-white rounded-2xl shadow max-w-md w-full">
+      <div className="p-6 bg-black rounded-2xl shadow max-w-md w-full">
         <div className="text-lg font-semibold mb-4">{activity.prompt}</div>
         <input className="w-full p-3 border rounded mb-3" value={input} onChange={e => setInput(e.target.value)} />
         <div className="flex gap-2">
